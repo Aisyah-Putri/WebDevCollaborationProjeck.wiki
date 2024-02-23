@@ -1,5 +1,6 @@
 Welcome to the WebDevCollaborationProjeck wiki!
-Pembuatan repo dengan 
+
+Pembuatan repository baru 
 1. new repository
 2. lalu beri nama 
 3. pilih publik atau private
